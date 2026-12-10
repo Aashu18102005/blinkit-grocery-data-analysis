@@ -96,7 +96,7 @@ The `BlinkIT Grocery Data` worksheet contains **8,523 records** and the followin
 
 ## Dashboard Preview
 
-
+![Dashboard Preview](./screenshots/Dashboard.png)
 
 *Snapshot of the Excel dashboard displaying grocery sales KPIs and comparisons across product categories and outlet segments.*
 
