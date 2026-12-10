@@ -100,8 +100,6 @@ The `BlinkIT Grocery Data` worksheet contains **8,523 records** and the followin
 
 *Snapshot of the Excel dashboard displaying grocery sales KPIs and comparisons across product categories and outlet segments.*
 
-> Save your dashboard screenshot in the repository as `screenshots/dashboard-preview.png`, or update the image path above to match the actual screenshot filename.
-
 ## Dashboard and Analysis
 
 The workbook contains three worksheets:
